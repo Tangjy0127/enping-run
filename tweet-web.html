@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026恩平环湖森林健康跑</title>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{font-size:16px;-webkit-text-size-adjust:100%}
+    body{
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+      color:#333;background:#f0f0f0;line-height:1.8;
+      -webkit-font-smoothing:antialiased;
+    }
+    .page{
+      max-width:640px;margin:0 auto;background:#fff;
+      padding:clamp(16px,4vw,32px) clamp(12px,3vw,28px);
+    }
+    .text{font-size:clamp(14px,2.5vw,16px);color:#333;line-height:1.85;margin-bottom:1em}
+    .text-center{text-align:center}.text-justify{text-align:justify}
+    .text-sm{font-size:clamp(12px,2vw,14px)}.text-blue{color:#1890ff;font-weight:700}
+    .mt-1{margin-top:8px}.mt-2{margin-top:16px}.mt-3{margin-top:24px}
+    .mb-1{margin-bottom:8px}.mb-2{margin-bottom:16px}.mb-3{margin-bottom:24px}
+    .my-3{margin-top:24px;margin-bottom:24px}.my-4{margin-top:32px;margin-bottom:32px}
+    img{display:block;max-width:100%;height:auto;margin:0 auto}.img-hero{width:100%;max-width:600px}
+    .img-qr{width:100%;max-width:260px}
+    .section-title{text-align:center;margin:36px 0 20px;position:relative}
+    .section-title span{display:inline-block;background:#fff;padding:0 16px;position:relative;z-index:2;font-size:clamp(16px,3vw,19px);font-weight:700;color:#333}
+    .section-title::after{content:"";position:absolute;bottom:-3px;left:50%;transform:translateX(-50%);width:120px;height:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M0,10 Q25,0 50,10 T100,10' fill='none' stroke='%2352c41a' stroke-width='2'/%3E%3C/svg%3E") center/contain no-repeat}
+    .badge-title{text-align:center;margin:36px 0 20px;position:relative}
+    .badge-title span{display:inline-block;background:#52c41a;color:#fff;padding:6px 22px;border-radius:20px;font-size:clamp(14px,2.5vw,16px);font-weight:700;position:relative;z-index:2}
+    .badge-title::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:130px;height:14px;z-index:1;opacity:.7;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M10,10 Q25,2 40,10 T70,10 Q85,18 90,10' fill='none' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+    .info-card{background:#fff;border:1px solid #e8e8e8;border-radius:12px;padding:clamp(16px,3vw,24px);margin-top:16px}
+    .org-section{margin-bottom:16px}.org-section:last-child{margin-bottom:0}
+    .org-badge{display:inline-block;padding:3px 14px;border-radius:4px;font-size:clamp(13px,2vw,14px);font-weight:700;color:#fff;margin-bottom:8px;letter-spacing:1px}
+    .org-badge.host{background:#f07c4a}.org-badge.co{background:#5b8def}.org-badge.exec{background:#52c41a}
+    .org-list{list-style:none;padding:0;color:#333;font-size:clamp(13px,2.5vw,15px);line-height:1.9}
+    .info-row{display:flex;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid #f0f0f0;font-size:clamp(13px,2.5vw,15px);color:#333;line-height:1.7}
+    .info-row:last-child{border-bottom:none}
+    .info-icon{flex-shrink:0;width:18px;height:18px;margin-top:2px}
+    .info-label{font-weight:700;color:#333;margin-bottom:2px}.info-value{color:#555}
+    .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+    .info-grid .info-row{border-bottom:1px solid #f0f0f0}
+    .info-grid .info-row:nth-child(2){border-bottom:none}
+    .card-divider{border:none;border-top:1px dashed #e0e0e0;margin:8px 0}
+    .sub-section{padding:12px 0;border-bottom:1px solid #f0f0f0}
+    .sub-section:last-child{border-bottom:none;padding-bottom:0}
+    .sub-section .sub-title{font-weight:700;font-size:clamp(14px,2.5vw,15px);color:#333;margin-bottom:6px;display:flex;align-items:center;gap:6px}
+    .sub-section .sub-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+    .sub-section .sub-body{font-size:clamp(13px,2.5vw,15px);color:#555;line-height:1.85;padding-left:14px}
+    .sub-section .sub-body .sub-label{font-weight:700;color:#666;margin-top:8px}
+    .sub-section .note{color:#999;font-size:clamp(12px,2vw,13px);margin-top:2px}
+    hr{border:none;border-top:1px solid #eee;margin:32px 0}
+    .intro-line{font-size:clamp(14px,2.5vw,16px);color:#555;line-height:2;text-align:center;margin-bottom:4px}
+    .cta-box{text-align:center;padding:clamp(12px,3vw,20px);background:linear-gradient(180deg,#f9fdf7 0%,#fff 100%);border-radius:12px}
+    .cta-box p{font-size:clamp(15px,3vw,18px);font-weight:700;color:#1890ff;line-height:2}
+    .img-layout-a{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:20px 0}
+    .img-layout-a .img-a-main{grid-column:1/-1;border-radius:10px;overflow:hidden}
+    .img-layout-a .img-a-sub{border-radius:10px;overflow:hidden}
+    .img-layout-a img{width:100%;height:100%;object-fit:cover;display:block}
+    .img-layout-d{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:20px 0}
+    .img-layout-d>div{border-radius:10px;overflow:hidden}
+    .img-layout-d img{width:100%;height:100%;object-fit:cover;display:block}
+    .img-layout-e{margin:20px 0;border-radius:10px;overflow:hidden}
+    .img-layout-e img{width:100%;display:block}
+    .img-card{position:relative;border-radius:10px;overflow:hidden}
+    .img-card .img-card-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.55));color:#fff;font-size:clamp(11px,1.8vw,13px);padding:20px 10px 8px;text-align:center;pointer-events:none}
+    @media(max-width:480px){
+      .page{padding:14px 10px}.section-title{margin:28px 0 16px}.section-title::after{width:90px;height:8px}
+      .badge-title{margin:28px 0 16px}.badge-title span{padding:5px 16px;font-size:13px}
+      .badge-title::after{width:100px;height:12px}hr{margin:24px 0}
+      .img-qr{max-width:200px}.info-card{padding:12px;border-radius:8px}
+      .org-badge{font-size:12px;padding:2px 10px}
+    }
+    @media(max-width:420px){
+      .info-grid{grid-template-columns:1fr}
+      .info-grid .info-row:nth-child(2){border-bottom:1px solid #f0f0f0}
+    }
+    @media(min-width:768px){
+      .page{border-radius:12px;margin-top:20px;margin-bottom:40px;box-shadow:0 2px 20px rgba(0,0,0,.06)}
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <img class="img-hero" src="https://mmbiz.qpic.cn/mmbiz_jpg/0Pf8kmI6CDCZLHWqA5uZ5Vo4QBDkiaY59OTIVaJ7X5o8bZafYBJtCN3ibp7Gibbh54KaZ3HF1c7LarAB58BgibC55uklqgSnapfj4uHawoYv9cY/640?wx_fmt=jpeg" alt="主标题" />
+
+  <div class="my-3">
+    <p class="intro-line">山水静候，碧道蜿蜒</p>
+    <p class="intro-line">五月的第一天</p>
+    <p class="intro-line">奔跑，是最动人的打开方式</p>
+  </div>
+
+  <div class="my-3">
+    <p class="intro-line"><strong>2026恩平环湖森林健康跑</strong></p>
+    <p class="intro-line">将于 5月1日活力开跑</p>
+    <p class="intro-line">以奔跑，赴一场山水之约</p>
+    <p class="intro-line">以陪伴，写一段假日时光</p>
+    <p class="intro-line">快来报名吧～</p>
+  </div>
+
+  <img class="img-qr my-3" src="https://mmbiz.qpic.cn/sz_mmbiz_png/0Pf8kmI6CDDB5r7lZUH91gnOovecZtMP62UeMBU5XQT8mLsD0gfxvlvrffLct5iaibQMaHpcK8qiaVcnK2Ikic6X9uJXQ5tkLibmus6yQXyGBQwI/640?wx_fmt=png" alt="免费报名" />
+  <p class="text text-center mb-2"><strong class="text-blue">免报名费，先到先得</strong></p>
+
+  <!-- 活动信息 -->
+  <div class="section-title"><span>活动信息</span></div>
+  <div class="info-card">
+
+    <div class="org-section">
+      <div class="org-badge host">主办单位</div>
+      <ul class="org-list">
+        <li>恩平市文化广电旅游体育局</li><li>东成镇人民政府</li><li>恩平市总工会</li><li>共青团恩平市委</li>
+      </ul>
+    </div>
+    <div class="org-section">
+      <div class="org-badge co">协办单位</div>
+      <ul class="org-list">
+        <li>恩平市水利局</li><li>恩平市林业局</li><li>恩平市资产管理委员会办公室</li><li>恩平市教育局</li>
+      </ul>
+    </div>
+    <div class="org-section">
+      <div class="org-badge exec">执行单位</div>
+      <ul class="org-list"><li>广州宽洋体育产业有限公司</li></ul>
+    </div>
+
+    <hr class="card-divider" />
+
+    <div class="info-grid">
+      <div class="info-row">
+        <svg class="info-icon" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="18" rx="2" stroke="#52c41a" stroke-width="2"/><line x1="3" y1="10" x2="21" y2="10" stroke="#52c41a" stroke-width="2"/><line x1="8" y1="2" x2="8" y2="6" stroke="#52c41a" stroke-width="2" stroke-linecap="round"/><line x1="16" y1="2" x2="16" y2="6" stroke="#52c41a" stroke-width="2" stroke-linecap="round"/></svg>
+        <div><div class="info-label">活动时间</div><div class="info-value">2026年5月1日 9:00-10:30</div></div>
+      </div>
+      <div class="info-row">
+        <svg class="info-icon" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="10" r="3" stroke="#52c41a" stroke-width="2"/><path d="M12 21c-4-4-8-6.5-8-11a8 8 0 1 1 16 0c0 4.5-4 7-8 11z" stroke="#52c41a" stroke-width="2"/></svg>
+        <div><div class="info-label">活动地点</div><div class="info-value">恩平泉林黄金小镇</div></div>
+      </div>
+    </div>
+
+    <div class="info-row">
+      <svg class="info-icon" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="#52c41a" stroke-width="2"/><path d="M5 20v-1a7 7 0 0 1 14 0v1" stroke="#52c41a" stroke-width="2" stroke-linecap="round"/></svg>
+      <div><div class="info-label">活动项目及规模</div><div class="info-value">健康跑，2026人</div></div>
+    </div>
+
+    <div class="info-row">
+      <svg class="info-icon" viewBox="0 0 24 24" fill="none"><polyline points="4 20 9 5 14 15 19 4 22 10" stroke="#52c41a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><div class="info-label">活动路线（约8.5公里）</div><div class="info-value">泉林黄金小镇航空飞行基地(起点) → 环湖东路 → 环湖北路 → 环湖西路 → 环湖南路 → 泉林黄金小镇航空飞行基地(终点)</div></div>
+    </div>
+
+    <hr class="card-divider" />
+
+    <div class="info-row">
+      <svg class="info-icon" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="18" rx="2" stroke="#f07c4a" stroke-width="2"/><line x1="3" y1="10" x2="21" y2="10" stroke="#f07c4a" stroke-width="2"/><line x1="8" y1="2" x2="8" y2="6" stroke="#f07c4a" stroke-width="2" stroke-linecap="round"/></svg>
+      <div><div class="info-label">报名时间</div><div class="info-value">2026年4月16日 10:00 — 4月26日 16:00</div></div>
+    </div>
+    <div class="info-row">
+      <svg class="info-icon" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="#f07c4a" stroke-width="2"/><path d="M5 20v-1a7 7 0 0 1 14 0v1" stroke="#f07c4a" stroke-width="2" stroke-linecap="round"/></svg>
+      <div><div class="info-label">报名对象</div><div class="info-value">面向广大市民开放，无年龄限制。7岁以下/65岁以上需评估身体状况；13周岁以下须监护人陪同报名。</div></div>
+    </div>
+    <div class="info-row">
+      <svg class="info-icon" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#f07c4a" stroke-width="2"/><text x="12" y="16" text-anchor="middle" font-size="12" fill="#f07c4a" font-weight="700">¥</text></svg>
+      <div><div class="info-label">报名费用</div><div class="info-value" style="color:#52c41a;font-weight:700;">免费</div></div>
+    </div>
+    <div class="info-row">
+      <svg class="info-icon" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="1" stroke="#f07c4a" stroke-width="2"/><rect x="13" y="3" width="8" height="8" rx="1" stroke="#f07c4a" stroke-width="2"/><rect x="3" y="13" width="8" height="8" rx="1" stroke="#f07c4a" stroke-width="2"/><rect x="13" y="13" width="8" height="8" rx="1" stroke="#f07c4a" stroke-width="2"/></svg>
+      <div><div class="info-label">报名方式</div><div class="info-value">扫码报名，先报先得，额满即止</div></div>
+    </div>
+
+    <hr class="card-divider" />
+
+    <div class="sub-section">
+      <div class="sub-title"><span class="sub-dot" style="background:#faad14;"></span>注意事项</div>
+      <div class="sub-body"><p>活动名额有限，报名后请务必按时到场参与活动，无故缺席将影响您后续参与本系列活动的资格。感谢理解与配合。</p></div>
+    </div>
+
+    <div class="sub-section">
+      <div class="sub-title"><span class="sub-dot" style="background:#1890ff;"></span>号码布领取</div>
+      <div class="sub-body">
+        <p>号码布是检录集结、领取活动完成物资的唯一凭证，支持<strong>活动前一天现场领取</strong>与<strong>活动前邮寄</strong>两种形式（二选一，报名时选择）：</p>
+        <p class="sub-label">现场领取</p>
+        <p>1. 领取时间：2026年4月30日 10:00-19:00</p>
+        <p>2. 领取地点：恩平市电视台一楼大厅</p>
+        <p class="note">✨ 领物详情敬请关注后续发布的《领物须知》推文。</p>
+        <p class="sub-label">活动前邮寄</p>
+        <p>1. 在报名填写信息页面选择"邮寄"方式领取号码布；</p>
+        <p>2. 选择邮寄服务的选手不再提供线下领取服务；</p>
+        <p>3. 该服务邮费到付，请务必准确填写有效的收货地址，具体金额和运送速度以快递公司为准；</p>
+        <p>4. 需提前签署电子《活动参与声明》；</p>
+        <p class="note">✨ 因报名者自身原因导致邮寄失败的，责任由报名者承担。</p>
+        <p class="sub-label">注</p>
+        <p>1. 18周岁以下参与者：领取号码布时须提交监护人及本人共同签署的《活动参与声明》；</p>
+        <p>2. 65周岁以上参与者：领取号码布时须提交直系亲属及本人共同签署的《活动参与声明》；</p>
+        <p>3. 号码布领取如有变动，请留意官方微信公众号"宽洋赛事"的推送。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="img-layout-e">
+    <img src="https://mmbiz.qpic.cn/mmbiz_jpg/0Pf8kmI6CDA9UB2wcre7fmTRdBrQbwJ5lPq68pc2IiauBwErSP3zicCWPupCmhCaw5tCfs3EapTO5arKfdrHDPxgv1B2jdeCUgwxyrTSwia674/640?wx_fmt=jpeg" alt="路线图" />
+  </div>
+
+  <img class="img-qr my-3" src="https://mmbiz.qpic.cn/sz_mmbiz_png/0Pf8kmI6CDDB5r7lZUH91gnOovecZtMP62UeMBU5XQT8mLsD0gfxvlvrffLct5iaibQMaHpcK8qiaVcnK2Ikic6X9uJXQ5tkLibmus6yQXyGBQwI/640?wx_fmt=png" alt="报名二维码" />
+  <p class="text text-center mb-2">先报先得，额满即止</p>
+  <p class="text text-center text-sm mb-2">*13周岁以下未成年人须通过"亲子组"入口报名，确保有监护人陪跑。</p>
+
+  <hr />
+
+  <div class="badge-title"><span>五一假期·运动度假两不误</span></div>
+  <p class="text text-justify mb-3">
+    五一黄金周，来泉林黄金小镇，让运动活力邂逅度假惬意，点亮你的美好假日时光。畅快跑完一程，还能尽情享受小镇的独特魅力——探秘飞行主题馆玩转新奇体验，打卡大河马赛车场感受追风速度。运动的酣畅淋漓与度假的悠然自得，在这里完美融合，一场身心皆宜的"跑玩"之旅就等你来👉
+  </p>
+
+  <div class="img-layout-a">
+    <div class="img-a-main img-card">
+      <img src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/0Pf8kmI6CDDMn3mfCibB3OxIYtZlL1iaCdkiaJICvr8Tiay8SvYQeQ06ic3LxJc8MT1phbZPiaOnzaaZY7Cw2QI7sqyF1NlqSejIemIO7v3Bu4udQ/640?wx_fmt=jpeg" alt="泉林黄金小镇" />
+      <span class="img-card-label">泉林黄金小镇全景</span>
+    </div>
+    <div class="img-a-sub img-card">
+      <img src="https://mmbiz.qpic.cn/mmbiz_jpg/0Pf8kmI6CDAXHN5m6VUffQSHJ3WjmKMceDQTIKTxO6vZTcgyR3bzKbOvxtIvtSIVnPUjImCQH6jibFtNhdptthNTE8qMwb1mRpdtziaVxKeTY/640?wx_fmt=jpeg" alt="飞行主题馆" />
+      <span class="img-card-label">飞行主题馆</span>
+    </div>
+    <div class="img-a-sub img-card">
+      <img src="https://mmbiz.qpic.cn/mmbiz_jpg/0Pf8kmI6CDDnC2BNvpOzw202rsa8er76RaxOFYl5HK9JckYcglib9w7myEsib0r4ica0yyAKGohuey0LTddibvk1BuJeicZZxT26u7q9GbPmucM0/640?wx_fmt=jpeg" alt="大河马赛车场" />
+      <span class="img-card-label">大河马赛车场</span>
+    </div>
+  </div>
+
+  <img class="img-qr my-3" src="https://mmbiz.qpic.cn/mmbiz_png/0Pf8kmI6CDAteQpjFpo6SAJtJeT28zFot6nPZxvf3ZHvxaiaSA49wgREpRYD0AjwH3cuCGt0g9OJVNu2YxFzR82boLaJKz0CTsDZIUwibyTQQ/640?wx_fmt=png" alt="关注二维码" />
+
+  <hr />
+
+  <div class="badge-title"><span>4A级景区跑道·步步皆是景</span></div>
+  <p class="text text-justify mb-3">
+    本次健康跑的活动路线位于国家4A级旅游景区——泉林黄金小镇，这里是广东省省级特色小镇（户外体育小镇），也是华南地区知名的户外运动基地。碧水蓝天之下，是拥有充沛负氧离子的超大自然氧吧。湖水澄澈、草木葱茏，奔跑时清风拂面，草木清香沁人心脾，每一次呼吸都是治愈，让你活力满满。湖光山色相伴，随手一拍即是氛围感拉满的运动大片。
+  </p>
+  <p class="text text-center mb-3">跑在风景里，乐在运动中。</p>
+
+  <div class="img-layout-d">
+    <div class="img-card">
+      <img src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/0Pf8kmI6CDDD5YvfjicQBssCwGDsyFTYYz26BFRWBhN5h2qTZ4k4Tw8Otp2ict1AeahReDEva3ODu9Sicy4TVibicUicTJqPRicj80DUDe4Sy83w6A/640?wx_fmt=jpeg" alt="景区风景" />
+      <span class="img-card-label">湖光山色</span>
+    </div>
+    <div class="img-card">
+      <img src="https://mmbiz.qpic.cn/sz_mmbiz_png/0Pf8kmI6CDDoUUE07kuhfpOnwnpwurA1CJOYhhNcicmSVEazUibLMGUg5wvk5V8u9mV6bib5zGtKeSDaGwPSTqQNHw0G0pHPpPoyhbb0XclPD8/640?wx_fmt=png" alt="活动照片" />
+      <span class="img-card-label">奔跑瞬间</span>
+    </div>
+  </div>
+
+  <hr />
+
+  <div class="badge-title"><span>全民齐动员，亲子乐无限</span></div>
+  <p class="text text-justify mb-3">
+    本次活动面向广大市民开放，无年龄限制，诚邀所有热爱运动的市民积极参与。无论是跑步爱好者、健身达人，还是亲子家庭、休闲跑者，都能在这找到属于自己的快乐。带着孩子一起出发，大手牵小手，在湖光山色中共享亲子时光；约上家人朋友结伴而行，边跑边聊，欣赏沿途美景，用脚步丈量生态之美，用陪伴温暖假期时光，让这场五一奔跑成为全家共享的美好回忆。
+  </p>
+
+  <div class="img-layout-d">
+    <div class="img-card">
+      <img src="https://mmbiz.qpic.cn/mmbiz_jpg/0Pf8kmI6CDAK6Q8xCy1W1r7n60ZFmqFnKMmzllKphIibwbtVwVGQeDNJJ0kkxPHGEu4Gias3YjicDYicwdPSlibviaXG0cvZt3NdURuDe9Fj5GsPI/640?wx_fmt=jpeg" alt="亲子活动" />
+      <span class="img-card-label">大手牵小手</span>
+    </div>
+    <div class="img-card">
+      <img src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/0Pf8kmI6CDCDd6pxl5h8dV5NcCMwj7gic8ovLOB15F6ibR1cTq6Pia0WlKEAAUPpr3dfB2nFia6w7j4oe69mQ2QpanndfOEM7NeHEqrQpdWCicGw/640?wx_fmt=jpeg" alt="活动现场" />
+      <span class="img-card-label">欢乐时光</span>
+    </div>
+  </div>
+
+  <div class="my-4">
+    <p class="intro-line">湖光为伴，亲友并肩</p>
+    <p class="intro-line">跑过环湖碧道的绝美风光</p>
+    <p class="intro-line">体验运动与休闲的双重乐趣</p>
+    <p class="intro-line">林间有风，路上有你——</p>
+    <p class="intro-line"><strong>2026恩平环湖森林健康跑</strong></p>
+    <p class="intro-line"><strong>5月1日，等你来～</strong></p>
+  </div>
+
+  <img class="img-qr my-3" src="https://mmbiz.qpic.cn/sz_mmbiz_png/0Pf8kmI6CDDB5r7lZUH91gnOovecZtMP62UeMBU5XQT8mLsD0gfxvlvrffLct5iaibQMaHpcK8qiaVcnK2Ikic6X9uJXQ5tkLibmus6yQXyGBQwI/640?wx_fmt=png" alt="报名二维码" />
+
+  <div class="cta-box my-3">
+    <p>免费报名</p>
+    <p>先报先得，额满即止</p>
+  </div>
+
+</div>
+</body>
+</html>
